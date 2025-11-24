@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Escuela en Orden</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #eef4ff;
+            margin: 0;
+        }
+        header, footer {
+            background: #2a6dd6;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        section {
+            background: white;
+            margin: 20px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 5px #0003;
+        }
+        textarea {
+            width: 100%;
+            height: 60px;
+            margin-top: 10px;
+        }
+        button {
+            margin-top: 10px;
+            padding: 10px 15px;
+            background: #2a6dd6;
+            border: none;
+            color: white;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        .respuesta {
+            margin-top: 10px;
+            background: #e9f1ff;
+            padding: 10px;
+            border-left: 4px solid #2a6dd6;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Mi Escuela en Orden</h1>
+    <p>Da tu opinión sobre cada aspecto del orden escolar</p>
+</header>
+
+<!-- 1. Disciplina -->
+<section>
+    <h2>1. Disciplina</h2>
+    <p>¿Qué opinas sobre la disciplina en tu escuela?</p>
+    <textarea id="op1"></textarea>
+    <button onclick="enviarOpinion1()">Enviar opinión</button>
+    <div id="resp1" class="respuesta"></div>
+</section>
+
+<!-- 2. Limpieza -->
+<section>
+    <h2>2. Limpieza</h2>
+    <p>¿Qué opinas sobre la limpieza en tu escuela?</p>
+    <textarea id="op2"></textarea>
+    <button onclick="enviarOpinion2()">Enviar opinión</button>
+    <div id="resp2" class="respuesta"></div>
+</section>
+
+<!-- 3. Respeto -->
+<section>
+    <h2>3. Respeto</h2>
+    <p>¿Qué opinas del respeto entre alumnos y maestros?</p>
+    <textarea id="op3"></textarea>
+    <button onclick="enviarOpinion3()">Enviar opinión</button>
+    <div id="resp3" class="respuesta"></div>
+</section>
+
+<!-- 4. Cuidado de Materiales -->
+<section>
+    <h2>4. Cuidado de materiales</h2>
+    <p>¿Cómo consideras que se cuidan los materiales escolares?</p>
+    <textarea id="op4"></textarea>
+    <button onclick="enviarOpinion4()">Enviar opinión</button>
+    <div id="resp4" class="respuesta"></div>
+</section>
+
+<!-- 5. Puntualidad -->
+<section>
+    <h2>5. Puntualidad</h2>
+    <p>¿Qué opinas sobre la puntualidad en tu escuela?</p>
+    <textarea id="op5"></textarea>
+    <button onclick="enviarOpinion5()">Enviar opinión</button>
+    <div id="resp5" class="respuesta"></div>
+</section>
+
+<footer>
+    © 2025 Mi Escuela en Orden
+</footer>
+
+<script>
+    // 5 funciones para mostrar tu opinión
+    function enviarOpinion1() {
+        document.getElementById("resp1").innerHTML =
+            "Tu opinión: " + document.getElementById("op1").value;
+    }
+    function enviarOpinion2() {
+        document.getElementById("resp2").innerHTML =
+            "Tu opinión: " + document.getElementById("op2").value;
+    }
+    function enviarOpinion3() {
+        document.getElementById("resp3").innerHTML =
+            "Tu opinión: " + document.getElementById("op3").value;
+    }
+    function enviarOpinion4() {
+        document.getElementById("resp4").innerHTML =
+            "Tu opinión: " + document.getElementById("op4").value;
+    }
+    function enviarOpinion5() {
+        document.getElementById("resp5").innerHTML =
+            "Tu opinión: " + document.getElementById("op5").value;
+    }
+</script>
+
+</body>
+</html>
